@@ -1,0 +1,12 @@
+build/
+*.elf
+*.nacp
+*.nro
+*.map
+*.o
+*.d
+debug.log
+config.ini
+scores.ini
+.DS_Store
+Thumbs.db
